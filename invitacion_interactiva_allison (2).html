@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e9f1">
+<title>Invitación de Allison · 9 años</title>
+<style>
+:root{--pink:#f4cddd;--rose:#d98eae;--lav:#dcd5f4;--cream:#fffaf5;--gold:#c9a45c;--ink:#76586b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 5%,transparent 28%),linear-gradient(135deg,#fff5f8,#f2edff 55%,#fff8ed);display:flex;align-items:center;justify-content:center;padding:22px;overflow-x:hidden}
+.sparkle{position:fixed;color:#d6b66f;opacity:.65;animation:twinkle 2.5s infinite alternate;pointer-events:none}
+@keyframes twinkle{to{transform:scale(1.5) rotate(25deg);opacity:1}}
+.wrap{width:min(100%,520px);text-align:center}
+.kicker{letter-spacing:3px;text-transform:uppercase;font-size:11px;color:#b27e9a;margin:8px 0 15px}
+h1{font-weight:normal;font-size:clamp(34px,9vw,52px);margin:4px 0;color:#a66f91}
+.subtitle{font-style:italic;font-size:17px;margin:0 0 24px}
+.envelope-area{perspective:1000px;margin:10px auto 18px;width:min(100%,390px);height:255px;position:relative;cursor:pointer}
+.envelope{position:absolute;inset:34px 0 0;background:linear-gradient(145deg,#f7dce8,#edc5d9);border-radius:12px;box-shadow:0 18px 38px #9c73902b;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49.5%,#e6b5cc 50%),linear-gradient(-35deg,transparent 49.5%,#f3ccdd 50%);clip-path:polygon(0 100%,50% 42%,100% 100%);border-radius:0 0 12px 12px}
+.flap{position:absolute;top:0;left:0;width:100%;height:58%;background:linear-gradient(135deg,#fbe8f0,#eabbd1);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s ease;z-index:5;filter:drop-shadow(0 4px 3px #b17c9633)}
+.seal{position:absolute;z-index:7;left:50%;top:44%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:linear-gradient(145deg,#fff7fb,#d8c9f0);border:2px solid #fff;box-shadow:0 3px 12px #9c739055;display:grid;place-items:center;font-size:27px;transition:opacity .4s}
+.letter{position:absolute;z-index:2;left:7%;width:86%;bottom:10px;height:190px;background:#fffdfb;border-radius:9px;padding:16px 12px;box-shadow:0 4px 15px #946c8422;transition:transform 1s ease,bottom 1s ease}
+.letter p{margin:4px;font-size:13px;font-style:italic}
+.princess{height:105px;width:100%;display:block;margin:0 auto}
+.tap{font-size:14px;color:#a66f91;letter-spacing:1px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.45}}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .seal{opacity:0}
+.open .letter{transform:translateY(-105px);z-index:8}
+.card{display:none;background:#ffffffd9;border:1px solid #f0d8e4;border-radius:22px;padding:24px 20px;margin:10px auto 0;box-shadow:0 12px 35px #9c739022;animation:appear .8s ease}
+.show .card{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.card h2{font-size:34px;font-weight:normal;color:#ad7897;margin:4px 0}
+.age{font-size:20px;color:#c19a54;margin:0 0 14px}
+.details{line-height:1.8;font-size:16px}
+.details strong{color:#a66f91;font-weight:normal}
+.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 4px}
+a,.again{display:inline-block;text-decoration:none;border:0;border-radius:30px;padding:12px 17px;font:14px Georgia,serif;background:#efd5e2;color:#805c72}
+a.secondary,.again{background:#e8e1f7;color:#75668f}
+.note{font-size:12px;color:#ad8b9f;margin-top:18px}
+@media(max-width:380px){.envelope-area{height:230px}.letter{height:175px}.open .letter{transform:translateY(-92px)}}
+</style>
+</head>
+<body>
+<div class="sparkle" style="top:9%;left:10%">✧</div><div class="sparkle" style="top:17%;right:12%;animation-delay:.8s">✦</div><div class="sparkle" style="bottom:12%;left:14%;animation-delay:1.3s">✧</div><div class="sparkle" style="bottom:18%;right:9%;animation-delay:.4s">✦</div>
+<main class="wrap" id="main">
+  <div class="kicker">Una invitación muy especial</div>
+  <h1>¡Estás invitado!</h1>
+  <p class="subtitle">Un día mágico está por comenzar…</p>
+  <div class="envelope-area" id="env" role="button" tabindex="0" aria-label="Abrir invitación">
+    <div class="envelope">
+      <div class="letter">
+        <svg class="princess" viewBox="0 0 220 120" aria-label="Princesita de cabello negro rizado" role="img">
+          <path d="M48 111 Q25 68 48 30 Q65 0 110 7 Q160 0 174 45 Q190 78 165 112Z" fill="#25202b"/>
+          <g fill="#25202b"><circle cx="51" cy="34" r="13"/><circle cx="42" cy="54" r="12"/><circle cx="48" cy="76" r="13"/><circle cx="63" cy="18" r="12"/><circle cx="83" cy="9" r="12"/><circle cx="145" cy="14" r="13"/><circle cx="166" cy="34" r="13"/><circle cx="179" cy="56" r="12"/><circle cx="171" cy="82" r="13"/></g>
+          <path d="M82 39 Q110 20 138 39 L145 77 Q139 104 110 106 Q81 104 75 77Z" fill="#f2c9b9"/>
+          <path d="M87 64 q7 -7 14 0 M119 64 q7 -7 14 0" fill="none" stroke="#493744" stroke-width="2" stroke-linecap="round"/>
+          <path d="M105 79 q5 5 10 0" fill="none" stroke="#bd718e" stroke-width="2" stroke-linecap="round"/>
+          <path d="M75 105 Q110 87 145 105 L165 120 H55Z" fill="#e9bfd8"/>
+          <path d="M86 30 L96 12 L110 25 L124 12 L136 31Z" fill="#e6c77d" stroke="#fff3ce" stroke-width="2"/>
+          <circle cx="110" cy="22" r="5" fill="#fff3ce"/>
+        </svg>
+        <p>Con cariño,</p><p><strong>Allison</strong></p>
+      </div>
+      <div class="flap"></div><div class="seal">♡</div>
+    </div>
+  </div>
+  <div class="tap" id="tap">TOCA EL SOBRE PARA ABRIRLO ✨</div>
+  <section class="card" id="card">
+    <div class="kicker">Mi día especial</div>
+    <h2>Allison</h2>
+    <p class="age">¡Cumplo 9 añitos! 👑</p>
+    <p class="details">Me encantaría que me acompañaras<br> a celebrar este día tan especial.</p>
+    <p class="details">🎀 <strong>Domingo 24 de enero de 2027</strong><br>🕒 <strong>3:00 de la tarde</strong></p>
+    <p class="details">📍 <strong>Calle Valle Cisne 1113</strong><br>Colonia Paseos del Valle<br>Tlajomulco de Zúñiga</p>
+    <p class="details">¡Te espero para compartir una tarde mágica! 💗</p>
+    <div class="actions">
+      <a href="https://www.google.com/maps/search/?api=1&query=Calle+Valle+Cisne+1113%2C+Paseos+del+Valle%2C+Tlajomulco+de+Z%C3%BA%C3%B1iga" target="_blank" rel="noopener">📍 Cómo llegar</a>
+    </div>
+    <button class="again" id="again">♡ Volver al sobre</button>
+    <p class="note">Con mucho cariño, Allison</p>
+  </section>
+</main>
+<script>
+const env=document.getElementById('env'), main=document.getElementById('main'), tap=document.getElementById('tap');
+function openInvite(){env.classList.add('open');main.classList.add('show');tap.style.display='none';}
+function closeInvite(){env.classList.remove('open');main.classList.remove('show');tap.style.display='block';}
+env.addEventListener('click',openInvite);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openInvite();}});
+document.getElementById('again').addEventListener('click',closeInvite);
+</script>
+</body></html>
